@@ -1,0 +1,10 @@
+{
+    "env_vars": {
+        "AUTH_ID": "bigquery-oauth",
+        "GCP_PROJECT_ID": "igbokwe",
+        "GCP_LOCATION": "global",
+        "DATA_AGENT_ID": "agent_edf2178e-d3c9-45bd-a405-9073aff2358a",
+        "GOOGLE_CLOUD_AGENT_ENGINE_ENABLE_TELEMETRY": "true",
+        "OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "true"
+    }
+}
