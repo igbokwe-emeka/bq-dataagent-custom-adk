@@ -2,3 +2,4 @@ google-adk[a2a]
 google-cloud-geminidataanalytics
 google-auth
 python-dotenv
+requests

@@ -36,7 +36,7 @@ logger.info("--- Initializing BigQuery Agent... ---")
 
 root_agent = LlmAgent(
     model="gemini-2.5-flash",
-    name="BigQueryAgent",
+    name="bq_dataagent_adk",
     description="A data assistant that answers natural language questions about BigQuery data using per-user GCP credentials.",
     instruction=SYSTEM_INSTRUCTION,
     tools=BIGQUERY_TOOLS,

@@ -1,4 +1,5 @@
 .env
+workforce_login.json
 *.pyc
 __pycache__/
 .adk/
